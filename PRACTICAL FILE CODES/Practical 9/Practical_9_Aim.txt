@@ -1,0 +1,12 @@
+Practical 9
+Aim: Write a program to evaluate each of the following equations.
+(V = u + at)
+Concept Used:
+Variable Declaration and Initialization.
+Arithmetic Operators (+, -, *, /).
+Mathematical Expressions in C.
+Use of the math.h Header File.
+sqrt() Function to calculate Square Root.
+printf() Function to display results.
+scanf() Function to accept user input.
+Use of Float Data Type for Decimal Values.

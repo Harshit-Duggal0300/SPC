@@ -1,0 +1,10 @@
+Practical 18
+Aim: Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.
+Concept Used:
+Fibonacci Series: A sequence in which each term is the sum of the previous two terms.
+for Loop: Used to execute a block of statements repeatedly.
+Even Numbers: Numbers divisible by 2 with remainder 0.
+break Statement: Terminates the loop immediately.
+continue Statement: Skips the current iteration and moves to the next iteration.
+goto Statement: Transfers program control to a labelled statement.
+printf(): Used to display output on the screen.

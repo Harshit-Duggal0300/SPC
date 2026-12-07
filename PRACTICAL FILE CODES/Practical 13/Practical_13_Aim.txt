@@ -1,0 +1,11 @@
+Practical 13
+Aim: Create a program to count the digits in a number and then print the reverse of the number also.
+Concept Used:
+while Loop: Used to repeat statements until the given condition becomes false.
+Modulo Operator (%): Used to extract the last digit of a number.
+Integer Division (/): Used to remove the last digit of a number.
+Digit Counting: Incrementing a counter variable for every digit.
+Number Reversal: Constructing the reverse by multiplying the current reverse by 10 and adding the extracted digit.
+Temporary Variable: Used to preserve the original number during processing.
+printf() Function: Used to display the output.
+scanf() Function: Used to accept input from the user.

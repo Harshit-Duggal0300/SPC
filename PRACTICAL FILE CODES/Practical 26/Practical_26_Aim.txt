@@ -1,0 +1,11 @@
+Practical 26
+Aim: Implement a structure for student details. Store multiple students in an array and display their information.
+Concept Used:
+Structure: A user-defined data type in C that groups different types of variables under one name.
+struct Keyword: Used to declare a structure in C.
+Array of Structures: Used to store information of multiple students using a single array.
+Structure Members: Variables declared inside a structure, such as roll number, name, and marks.
+Dot (.) Operator: Used to access individual members of a structure.
+for Loop: Used to take input and display information of multiple students.
+scanf(): Used to accept student details from the user.
+printf(): Used to display student information.

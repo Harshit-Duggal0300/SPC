@@ -1,0 +1,11 @@
+Practical 8
+Aim: To write a C program using the ternary operator to find the maximum of three numbers and perform type casting between int, float, and char data types.
+Concept Used:
+Ternary Operator (?:).
+Conditional Expressions.
+Finding Maximum of Three Numbers.
+Type Casting in C.
+Implicit Type Conversion.
+Explicit Type Conversion.
+Conversion between int, float, and char data types.
+printf() Function for displaying output.

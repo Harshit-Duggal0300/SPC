@@ -1,0 +1,10 @@
+Practical 24
+Aim: Create a program to Multiply Two Matrices Using Multi-Dimensional Arrays.
+Concept Used:
+Multi-Dimensional Array: An array that stores elements in multiple dimensions, such as rows and columns.
+Two-Dimensional Array: Used to represent matrices in C.
+Nested Loops: Used to access and process matrix elements.
+Matrix Multiplication: The multiplication of two matrices by multiplying rows of the first matrix with columns of the second matrix.
+Matrix Compatibility: The number of columns in the first matrix must be equal to the number of rows in the second matrix.
+for Loop: Used to traverse rows and columns of matrices.
+printf() and scanf(): Used to display and accept matrix elements.

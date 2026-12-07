@@ -1,0 +1,11 @@
+Practical 27
+Aim: Create a program to add two distances in inch & feet using the concept of structures.
+Concept Used:
+Structure: A user-defined data type used to group different types of variables under one name.
+struct Keyword: Used to declare a structure in C.
+Structure Members: Variables declared inside a structure, such as feet and inches.
+Dot (.) Operator: Used to access individual members of a structure.
+Structure Variables: Variables created using a structure to store distance values.
+Addition: Used to add the feet and inches of two distances.
+Carry: When inches reach 12 or more, they are converted into feet because 1 foot = 12 inches.
+printf() and scanf(): Used to display and accept distance values.

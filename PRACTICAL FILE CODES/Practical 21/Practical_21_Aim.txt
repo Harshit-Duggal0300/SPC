@@ -1,0 +1,10 @@
+Practical 21
+Aim: Experiment with auto, static, register, and extern variables.
+Concept Used:
+Storage Classes: Define the scope, lifetime, and storage characteristics of variables in C.
+auto: The default storage class for local variables. Its value is not retained between function calls.
+static: Retains its value between function calls throughout the execution of the program.
+register: Suggests storing a variable in a CPU register for faster access. The compiler may ignore this request.
+extern: Declares a global variable that is defined elsewhere in the program.
+Scope: Determines where a variable can be accessed.
+Lifetime: Determines how long a variable exists during program execution.

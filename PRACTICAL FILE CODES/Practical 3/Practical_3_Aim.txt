@@ -1,0 +1,11 @@
+Practical 3
+Aim: Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+Concept Used:
+Preprocessor Directives (#)
+Header File (stdio.h)
+Macro Definition (#define)
+Symbolic Constants
+Single-line Comments (//)
+Multi-line Comments (/* */)
+Output Function (printf())
+Input Function (scanf())

@@ -1,0 +1,11 @@
+Practical 28
+Aim: Create a program to add two complex numbers using the concept of structures in C.
+Concept Used:
+Structure: A user-defined data type used to group different types of variables under one name.
+struct Keyword: Used to declare a structure in C.
+Complex Number: A number represented in the form a + bi, where a is the real part and b is the imaginary part.
+Structure Members: Variables declared inside a structure to store real and imaginary parts.
+Dot (.) Operator: Used to access individual members of a structure.
+Addition of Complex Numbers: Real parts and imaginary parts are added separately.
+Structure Variables: Used to store individual complex numbers and their sum.
+printf() and scanf(): Used to display and accept complex number values.
